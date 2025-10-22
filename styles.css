@@ -1,0 +1,1070 @@
+<style>
+  /*#clock span {
+  display: inline-block;
+  width: 50px;
+  height: 85px;
+  background: url('http://i.imgur.com/uBTxTTD.jpg');
+  background-position: 0 0;
+}
+
+#clock span:nth-child(even) {
+  margin-right: 15px;
+}*/
+  
+  #clock {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.time-container {
+    text-align: center;
+}
+
+#clock span {
+    display: inline-block;
+    width: 50px;
+    height: 85px;
+    background: url('http://i.imgur.com/uBTxTTD.jpg');
+    background-position: 0 0;
+}
+
+.label {
+    font-size: 20px;
+    margin-top: 10px;
+    color: #000; /* Adjust color as needed */
+}
+
+#days-label {
+    font-weight: bold;
+    font-size: 24px;
+    color: #000; /* Adjust color as needed */
+}
+    .notifier-alert {
+        top: 95px;
+        z-index: 9;
+    }
+
+    /* #hero .slider-wrapper .carousel-item {
+        background-size: contain !important;
+    } */
+
+    /* .slider-nav-wrapper {
+        bottom: 21px !important;
+    } */
+
+    @media only screen and (max-width:1280px) and (min-width: 850px) {
+        div#nav-tab a.nav-link {
+            padding: 1rem 1.5rem !important;
+        }
+
+        div#nav-tab2 a.nav-link {
+            padding: 1rem 1.5rem !important;
+        }
+    }
+
+    @media (min-width: 800px) {
+
+        #usedcargala .modal-lg,
+        #usedcargala .modal-xl {
+            max-width: auto !important;
+            margin-top: 3% !important
+        }
+
+        #usedcargala .modal.show .modal-dialog {
+            margin-top: 3% !important
+        }
+    }
+
+    .btn-wrapper.btn-to-right {
+        top: 0 !important;
+        right: 5px !important;
+    }
+
+    .videoslide {
+        height: 95% !important;
+    }
+
+    /* Ipad Pro Portrait */
+    @media(min-width:1024px) and (max-width:1025px) {
+
+        /*22March*/
+        .price-grid-wrapper tbody td {
+            min-width: 126px;
+        }
+
+        .price-grid-wrapper tbody td a.btn {
+            padding: 0.5rem 1rem !important;
+        }
+
+        header.bg-primary .col-md-12 {
+            display: flex !important;
+            flex-wrap: wrap;
+        }
+
+        header.bg-primary .col-md-12 .col-md-3 {
+            min-width: 50%;
+        }
+
+        /*career tab 23march*/
+
+        #process .article-cards-wrapper .card-group .card {
+            flex: 0 0 50%;
+        }
+
+        .tabs-wrapper .nav-tabs {
+            justify-content: center !important;
+        }
+    }
+
+
+    @media (max-width: 992px) {
+
+        /*22March*/
+        .price-grid-wrapper tbody:before {
+            content: '>>';
+            position: absolute;
+            right: 10%;
+            top: 13px;
+            color: var(--primary-color);
+            font-family: var(--bold-fonts);
+            font-size: var(--body-fonts-size);
+            font-weight: inherit;
+            animation: slide 1s infinite;
+        }
+
+        .price-grid-wrapper tbody td {
+            min-width: 126px;
+        }
+
+        .price-grid-wrapper tbody td a.btn {
+            padding: 0.5rem 1rem !important;
+        }
+
+        header.bg-primary .col-md-12 {
+            display: flex !important;
+            flex-wrap: wrap;
+        }
+
+        header.bg-primary .col-md-12 .col-md-3 {
+            min-width: 50%;
+        }
+
+        /*career tab 23march*/
+
+        #process .article-cards-wrapper .card-group .card {
+            flex: 0 0 50%;
+        }
+
+        .tabs-wrapper .nav-tabs {
+            justify-content: center !important;
+        }
+
+    }
+
+    @media (max-width: 992px) {
+        .slider-wrapper .carousel-content p {
+            display: none;
+        }
+
+        .slider-wrapper .carousel-content h3 {
+            font-size: 18px;
+        }
+
+        .blinking,
+        .slider-wrapper .price-tag {
+            font-size: 12px;
+        }
+
+        .slider-wrapper .btn-wrapper a {
+            padding: 5px 15px;
+            font-size: 12px;
+        }
+    }
+
+    /*767*/
+    @media (max-width: 767px) {
+
+        /*22march career tab */
+        #process .article-cards-wrapper .card-group .card {
+            flex: 0 0 auto;
+        }
+
+        /*22March*/
+        .tabs-wrapper .nav-tabs {
+            justify-content: center !important;
+        }
+
+        .btn-wrapper.btn-to-right a.btn {
+            padding: 10px 15px;
+        }
+
+        .notifier-alert {
+            top: 80px;
+            z-index: 9;
+            left: 10px;
+        }
+    }
+
+    /* Ipad Pro Portrait  */
+    @media(min-width:1024px) and (max-width:1025px) {
+
+        /*22March*/
+        .price-grid-wrapper tbody td {
+            min-width: 126px;
+        }
+
+        .price-grid-wrapper tbody td a.btn {
+            padding: 0.5rem 1rem !important;
+        }
+
+        header.bg-primary .col-md-12 {
+            display: flex !important;
+            flex-wrap: wrap;
+        }
+
+        header.bg-primary .col-md-12 .col-md-3 {
+            min-width: 50%;
+        }
+
+        /*career tab 23march*/
+
+        #process .article-cards-wrapper .card-group .card {
+            flex: 0 0 50%;
+        }
+
+        .tabs-wrapper .nav-tabs {
+            justify-content: center !important;
+        }
+    }
+
+    .media-wrapper .card-body {
+        height: 340px !important;
+    }
+
+    .media-wrapper .card-header a img {
+        width: 16px;
+        margin-right: 0.5rem;
+    }
+
+    @media only screen and (min-width:1745px) and (max-width:1918px) {
+        .media-wrapper .card-body {
+            height: 315px !important;
+        }
+    }
+
+    @media only screen and (min-width: 1280px) and (max-width: 1537px) {
+        .media-wrapper .card-body {
+            height: 230px !important;
+        }
+    }
+
+    @media only screen and (min-width: 1536px) and (max-width: 1745px) {
+        .media-wrapper .card-body {
+            height: 270px !important;
+        }
+    }
+
+    @media only screen and (max-width: 1024px) and (min-width: 576px) {
+
+        .media-wrapper .card-header,
+        .media-wrapper .card-footer {
+            font-size: 14px;
+        }
+
+        .media-wrapper .card-header {
+            display: block;
+        }
+
+        .media-wrapper .card-header a {
+            font-size: 12px;
+        }
+    }
+
+    @media(min-width:768px) and (max-width:1200px) {
+        .customer-wrapper .card-body {
+            padding: 16px;
+        }
+
+        .customer-wrapper .card-body a p {
+            font-size: 14px;
+        }
+    }
+
+    @media only screen and (min-width:768px) and (max-width:800px) {
+        .notifier-alert {
+            top: 55px !important;
+        }
+
+    }
+
+    @media only screen and (min-width:801px) and (max-width:1024px) {
+        .notifier-alert {
+            top: 114px !important;
+        }
+
+    }
+
+    @media only screen and (min-width: 1025px) and (max-width: 1366px) {
+        .notifier-alert {
+            top: 95px !important;
+            z-index: 9;
+        }
+    }
+
+    @media only screen and (min-width:769px) and (max-width:1024px) {
+        .media-wrapper .card-body {
+            height: 180px !important;
+        }
+
+    }
+
+    @media (max-width: 768px) {
+
+        .media-wrapper .card {
+            margin-left: 0px !important;
+            margin-right: 0px !important;
+        }
+.media-wrapper .card-body {
+            height: 270px !important;
+        }
+
+        .slider-wrapper .carousel-inner .carousel-item {
+            height: 270px;
+            background-position: right;
+        }
+    }
+
+    .media-wrapper .card-header {
+        background: var(--primary-color) !important;
+        color: #fff;
+    }
+
+    #socialMediaRow .card {
+        margin-bottom: 20px;
+    }
+  .section-title h1 {
+    font-size: var(--bold-fonts-size);
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+    #hero {
+  /*height: 670px;*/
+    height: calc(75vh - 0vh) !important;
+}
+  #hero .slider-wrapper .carousel-item {
+   /* background-size: cover !important;*/
+    height: calc(75vh - 0vh) !important;
+}
+     @media only screen and (min-width: 320px) and (max-width: 420px) {
+      #hero {
+        height: 670px;
+        height: auto !important;
+    }
+      #hero .slider-wrapper .carousel-item {
+        height: calc(100vh - 78vh) !important;
+    }
+  }
+   
+  @media only screen and (min-width: 768px) and (max-width: 999px) {
+      #hero, #hero .carousel-item {
+        height: 500px !important;
+    }
+  }
+  
+  @media only screen and (min-width: 601px) and (max-width: 800px) {
+      #hero .slider-wrapper .carousel-item {
+        height: calc(100vh - 65vh) !important;
+    }
+  #hero {
+        height: auto !important;
+    }
+  }
+    
+  @media only screen and (min-width: 801px) and (max-width: 1026px) {
+      #hero {
+        height: auto !important;
+    }
+      #hero .slider-wrapper .carousel-item {
+        height: calc(100vh - 70vh) !important;
+    }
+  }
+  .section-title h1 {
+    z-index: 0 !important;
+  }
+</style>
+{
+  "@context": "https://schema.org",
+  "@type": "Corporation",
+  "name": "Suzuki Pakistan",
+  "url": "https://suzukipakistan.com/",
+  "logo": "https://suzukipakistan.com/media/logo.png",
+  "contactPoint": {
+	"@type": "ContactPoint",
+	"telephone": "0336-7789854",
+	"contactType": "customer service"
+  },
+  "sameAs": [
+    "https://www.facebook.com/SuzukiPakistan/",
+    "https://www.instagram.com/suzukipakistan/?hl=en",
+    "https://twitter.com/suzukipakistan/",
+    "https://pk.linkedin.com/company/suzukipakistan"
+  ]
+}
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+	"@type": "Question",
+	"name": "What is Suzuki certified used car?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is the best Suzuki used car model not older than 5 years and driven less than 75,000 kms.
+ 
+Suzuki is the Pioneer in Pakistan to bring the concept of Suzuki Certified used car."
+	}
+  },{
+	"@type": "Question",
+	"name": "What are warranty criteria?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pak Suzuki offers warranty in 3 criteria
+ 
+Category A: 15000 km or 1 year up to 2 years old car
+Category B: 7500 km or 6 months up to 5 years old car
+Category C: 3000 km or 3 months up to 6 years old car"
+	}
+  },{
+	"@type": "Question",
+	"name": "What does Free service includes?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It includes up to 3 free inspection services and basic routine check up."
+	}
+  },{
+	"@type": "Question",
+	"name": "What is the warranty coverage of Suzuki Certified Used Car?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+  	"text": "Pak Suzuki gives used car warranty as per standard warranty terms as per Warranty Booklet. This Warranty covers mechanical components, included in the manufacturer's original build specifications except exclusions indicated.
+ 
+Certified used cars warranty may only be availed at the specific dealership from where the vehicle was purchased."
+	}
+  },{
+	"@type": "Question",
+	"name": "What is Certified Used Car Gala?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pak Suzuki has set the benchmark for selling certified used cars in Pakistan since Gala events started in 2012. Pak Suzuki arranges GALA every quarterly/bi annually in Karachi, Lahore, Rawalpindi and Multan which has revolutionized the used car buying experience in Pakistan.
+    }
+{In gala events, large number of certified used cars bought by our authorized dealerships backed up by Pak Suzuki Warranty are sold which is a testament to the fact that Suzuki certified used cars are quality vehicles and customers truly trust and have confidence in Suzuki certified used cars. Suzuki Used Car Gala is family event where families buy the best used cars in town."
+	}
+  },{
+	"@type": "Question",
+	"name": "Will Pak Suzuki dealerships offer best price of my car?",
+	"acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Suzuki authorized dealerships offer best price for your car after complete evaluation of your vehicle."
+	}
+  },{
+	"@type": "Question",
+	"name": "Can I exchange any brand car to a New or Used Suzuki?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, Pak Suzuki dealers welcome their customer to exchange to a new Suzuki from any brand/s; subject to buying price agreed by customer as per condition of the car assessed by dealerships."
+	}
+  },
+  {
+"@type": "Question",
+	"name": "Which Suzuki models covers in Exchange program?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Customer can exchange from wide variety of locally produced Suzuki product."
+	}
+  },{
+	"@type": "Question",
+	"name": "What is delivery time of new vehicle under exchange program?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "All new vehicles under exchange program are delivered on priority basis depending upon the demand and supply of vehicles."
+	}
+  },{
+	"@type": "Question",
+	"name": "Does Certified Used Car come with any letter of authenticity?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "All Suzuki Certified Used cars come with Pak Suzuki Used car Warranty Certificate."
+	}
+  },{"@type": "Question",
+	"name": "Can I only sell my used car to Suzuki dealerships?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dealers may evaluate customer used cars and buying transaction can be done subject to buying price agreed by customer as per condition of the car assessed by dealerships."
+	}
+  },{
+	"@type": "Question",
+	"name": "Can I Exchange my car at Suzuki dealerships nationwide?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Exchange program covers all dealership where evaluator is available."
+	}
+  },{
+	"@type": "Question",
+	"name": "What is payment procedure in Exchange?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "After evaluation of your used car by dealerships and assessment of price as per condition of vehicle and same buying price agreed by customer; customer has to just pay the price difference amount towards the Retail price of new car."
+	}
+  }]
+}
+{
+  "@context": "https://schema.org/",
+  "@type": "WebSite",
+  "name": "Suzuki Pakistan",
+  "url": "https://suzukipakistan.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://suzukipakistan.com/{search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+{
+  "@context": "https://schema.org",
+  "@type": "Corporation",
+  "name": "Suzuki Pakistan",
+  "url": "https://suzukipakistan.com/",
+  "logo": "https://suzukipakistan.com/media/logo.png",
+  "contactPoint": {
+	"@type": "ContactPoint",
+	"telephone": "0336-7789854",
+	"contactType": "customer service"
+  },
+  "sameAs": [
+    "https://www.facebook.com/SuzukiPakistan/",
+    "https://www.instagram.com/suzukipakistan/?hl=en",
+    "https://twitter.com/suzukipakistan/",
+    "https://pk.linkedin.com/company/suzukipakistan"
+  ]
+}
+
+{
+  "@context": "https://schema.org",
+  "@type": "AutomotiveBusiness",
+  "name": "Suzuki Pakistan",
+  "image": "https://suzukipakistan.com/media/logo.png",
+  "url": "https://suzukipakistan.com/",
+  "telephone": "021-111-789-854",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Karachi",
+    "addressCountry": "PK"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Monday",
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Tuesday",
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ]
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Alto VXR 2022",
+  "image": "",
+  "description": "2022 registered Alto, with an incredibly low mileage of just 4220 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5576",
+    "priceCurrency": "PKR",
+    "price": "2550000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Cultus VXL 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5570053830.jpg",
+  "description": "2022 registered cultus, with an incredibly low mileage of just 13,028 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5570",
+    "priceCurrency": "PKR",
+    "price": "3550000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Cultus VXL 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5565093527.21",
+  "description": "2022 registered bolan, with an incredibly low mileage of just 10,031 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5565",
+    "priceCurrency": "PKR",
+    "price": "1850000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Alto VXR 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5558052058.09",
+  "description": "2022 registered alto, with an incredibly low mileage of just 1912 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5558",
+    "priceCurrency": "PKR",
+    "price": "2590000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Alto VXR 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5557051911.47",
+  "description": "2022 registered alto, with an incredibly low mileage of just 8000 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5557",
+    "priceCurrency": "PKR",
+    "price": "2665000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Alto VXR 2021",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5549060044.54",
+  "description": "2021 registered cultus, with an incredibly low mileage of just 1600 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5549",
+    "priceCurrency": "PKR",
+    "price": "3800000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Alto VXR 2023",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5547115433.jpeg",
+  "description": "2023 registered alto, with an incredibly low mileage of just 7435 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5547",
+    "priceCurrency": "PKR",
+    "price": "",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Wagon R VXL 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5546091645.jpeg",
+  "description": "2022 registered wagon R, with an incredibly low mileage of just 5000 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5546",
+    "priceCurrency": "PKR",
+    "price": "3275000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Wagon R VXL 2017",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5545082136.jpg",
+  "description": "2017 registered wagon R, with an incredibly low mileage of just 78138 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5545",
+    "priceCurrency": "PKR",
+    "price": "2225000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Wagon R VXL 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5544081810.27",
+  "description": "2022 registered wagon R, with an incredibly low mileage of just 13075 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5544",
+    "priceCurrency": "PKR",
+    "price": "2950000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Alto VXR 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5538072536.19",
+  "description": "2022 registered alto, with an incredibly low mileage of just 2800 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5538",
+    "priceCurrency": "PKR",
+    "price": "",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Swift DLX 2016",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5537072336.jpg",
+  "description": "2016 registered swift, with an incredibly low mileage of just 21000 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5537",
+    "priceCurrency": "PKR",
+    "price": "3050000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Wagon R VXL 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5544081810.27",
+  "description": "2022 registered wagon R, with an incredibly low mileage of just 13075 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5544",
+    "priceCurrency": "PKR",
+    "price": "2950000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Alto VXR 2021",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5538055944.19",
+  "description": "2021 registered alto, with an incredibly low mileage of just 25,500 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5534#5",
+    "priceCurrency": "PKR",
+    "price": "",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Swift DLX 2019",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5530035414.jpg",
+  "description": "2019 registered swift, with an incredibly low mileage of just 61,949 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5530",
+    "priceCurrency": "PKR",
+    "price": "2250000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Wagon R VXL 2021",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5527121941.27",
+  "description": "2021 registered wagon R, with an incredibly low mileage of just 42,157 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5527",
+    "priceCurrency": "PKR",
+    "price": "2850000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Wagon R VXL 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5526121505.49",
+  "description": "2022 registered wagon R, with an incredibly low mileage of just 12,961 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5526",
+    "priceCurrency": "PKR",
+    "price": "2950000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Wagon R VXL AGS 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5523050745.jpg",
+  "description": "2022 registered wagon R, with an incredibly low mileage of just 13,254 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5523",
+    "priceCurrency": "PKR",
+    "price": "3300000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Alto VXL 2023",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5517071331.33",
+  "description": "2023 registered alto, with an incredibly low mileage of just 500 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5517",
+    "priceCurrency": "PKR",
+    "price": "",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Alto VXR 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5516070539.jfif",
+  "description": "2022 registered alto, with an incredibly low mileage of just 28,844 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5516",
+    "priceCurrency": "PKR",
+    "price": "2470000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Cultus VXL AGS 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5514014113.30",
+  "description": "2022 registered cultus, with an incredibly low mileage of just 16232 km, with an exceptional feature of AGS",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5514",
+    "priceCurrency": "PKR",
+    "price": "3980000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Wagon R VXL AGS 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5513012217.05",
+  "description": "2022 registered wagon R, with an incredibly low mileage of just 11292 km, with an exceptional feature of AGS",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5513",
+    "priceCurrency": "PKR",
+    "price": "3500000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Alto VXR 2022",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5507124615.jpeg",
+  "description": "2022 registered alto, with an incredibly low mileage of just 11,500 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5507",
+    "priceCurrency": "PKR",
+    "price": "2550000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{
+  "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Swift DLX 2021",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5498112748.20",
+  "description": "2021 registered swift, with an incredibly low mileage of just 63,252 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5498",
+    "priceCurrency": "PKR",
+    "price": "2900000",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+{ "@context": "https://schema.org/", 
+  "@type": "Product", 
+  "name": "Alto VXR 2021",
+  "image": "https://suzukipakistan.com/Media/Used-Cars/Product/5486071335.19",
+  "description": "2021 registered alto, with an incredibly low mileage of just 24,500 km, with an exceptional feature of manual transmission",
+  "brand": {
+    "@type": "Brand",
+    "name": "Suzuki Pakistan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suzukipakistan.com/ad-detail?productid=5486",
+    "priceCurrency": "PKR",
+    "price": "",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition"
+  }
+}
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

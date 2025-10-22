@@ -1,0 +1,395 @@
+  /*#clock span {
+  display: inline-block;
+  width: 50px;
+  height: 85px;
+  background: url('http://i.imgur.com/uBTxTTD.jpg');
+  background-position: 0 0;
+}
+
+#clock span:nth-child(even) {
+  margin-right: 15px;
+}*/
+  
+  #clock {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.time-container {
+    text-align: center;
+}
+
+#clock span {
+    display: inline-block;
+    width: 50px;
+    height: 85px;
+    background: url('http://i.imgur.com/uBTxTTD.jpg');
+    background-position: 0 0;
+}
+
+.label {
+    font-size: 20px;
+    margin-top: 10px;
+    color: #000; /* Adjust color as needed */
+}
+
+#days-label {
+    font-weight: bold;
+    font-size: 24px;
+    color: #000; /* Adjust color as needed */
+}
+    .notifier-alert {
+        top: 95px;
+        z-index: 9;
+    }
+
+    /* #hero .slider-wrapper .carousel-item {
+        background-size: contain !important;
+    } */
+
+    /* .slider-nav-wrapper {
+        bottom: 21px !important;
+    } */
+
+    @media only screen and (max-width:1280px) and (min-width: 850px) {
+        div#nav-tab a.nav-link {
+            padding: 1rem 1.5rem !important;
+        }
+
+        div#nav-tab2 a.nav-link {
+            padding: 1rem 1.5rem !important;
+        }
+    }
+
+    @media (min-width: 800px) {
+
+        #usedcargala .modal-lg,
+        #usedcargala .modal-xl {
+            max-width: auto !important;
+            margin-top: 3% !important
+        }
+
+        #usedcargala .modal.show .modal-dialog {
+            margin-top: 3% !important
+        }
+    }
+
+    .btn-wrapper.btn-to-right {
+        top: 0 !important;
+        right: 5px !important;
+    }
+
+    .videoslide {
+        height: 95% !important;
+    }
+
+    /* Ipad Pro Portrait */
+    @media(min-width:1024px) and (max-width:1025px) {
+
+        /*22March*/
+        .price-grid-wrapper tbody td {
+            min-width: 126px;
+        }
+
+        .price-grid-wrapper tbody td a.btn {
+            padding: 0.5rem 1rem !important;
+        }
+
+        header.bg-primary .col-md-12 {
+            display: flex !important;
+            flex-wrap: wrap;
+        }
+
+        header.bg-primary .col-md-12 .col-md-3 {
+            min-width: 50%;
+        }
+
+        /*career tab 23march*/
+
+        #process .article-cards-wrapper .card-group .card {
+            flex: 0 0 50%;
+        }
+
+        .tabs-wrapper .nav-tabs {
+            justify-content: center !important;
+        }
+    }
+
+
+    @media (max-width: 992px) {
+
+        /*22March*/
+        .price-grid-wrapper tbody:before {
+            content: '>>';
+            position: absolute;
+            right: 10%;
+            top: 13px;
+            color: var(--primary-color);
+            font-family: var(--bold-fonts);
+            font-size: var(--body-fonts-size);
+            font-weight: inherit;
+            animation: slide 1s infinite;
+        }
+
+        .price-grid-wrapper tbody td {
+            min-width: 126px;
+        }
+
+        .price-grid-wrapper tbody td a.btn {
+            padding: 0.5rem 1rem !important;
+        }
+
+        header.bg-primary .col-md-12 {
+            display: flex !important;
+            flex-wrap: wrap;
+        }
+
+        header.bg-primary .col-md-12 .col-md-3 {
+            min-width: 50%;
+        }
+
+        /*career tab 23march*/
+
+        #process .article-cards-wrapper .card-group .card {
+            flex: 0 0 50%;
+        }
+
+        .tabs-wrapper .nav-tabs {
+            justify-content: center !important;
+        }
+
+    }
+
+    @media (max-width: 992px) {
+        .slider-wrapper .carousel-content p {
+            display: none;
+        }
+
+        .slider-wrapper .carousel-content h3 {
+            font-size: 18px;
+        }
+
+        .blinking,
+        .slider-wrapper .price-tag {
+            font-size: 12px;
+        }
+
+        .slider-wrapper .btn-wrapper a {
+            padding: 5px 15px;
+            font-size: 12px;
+        }
+    }
+
+    /*767*/
+    @media (max-width: 767px) {
+
+        /*22march career tab */
+        #process .article-cards-wrapper .card-group .card {
+            flex: 0 0 auto;
+        }
+
+        /*22March*/
+        .tabs-wrapper .nav-tabs {
+            justify-content: center !important;
+        }
+
+        .btn-wrapper.btn-to-right a.btn {
+            padding: 10px 15px;
+        }
+
+        .notifier-alert {
+            top: 80px;
+            z-index: 9;
+            left: 10px;
+        }
+    }
+
+    /* Ipad Pro Portrait  */
+    @media(min-width:1024px) and (max-width:1025px) {
+
+        /*22March*/
+        .price-grid-wrapper tbody td {
+            min-width: 126px;
+        }
+
+        .price-grid-wrapper tbody td a.btn {
+            padding: 0.5rem 1rem !important;
+        }
+
+        header.bg-primary .col-md-12 {
+            display: flex !important;
+            flex-wrap: wrap;
+        }
+
+        header.bg-primary .col-md-12 .col-md-3 {
+            min-width: 50%;
+        }
+
+        /*career tab 23march*/
+
+        #process .article-cards-wrapper .card-group .card {
+            flex: 0 0 50%;
+        }
+
+        .tabs-wrapper .nav-tabs {
+            justify-content: center !important;
+        }
+    }
+
+    .media-wrapper .card-body {
+        height: 340px !important;
+    }
+
+    .media-wrapper .card-header a img {
+        width: 16px;
+        margin-right: 0.5rem;
+    }
+
+    @media only screen and (min-width:1745px) and (max-width:1918px) {
+        .media-wrapper .card-body {
+            height: 315px !important;
+        }
+    }
+
+    @media only screen and (min-width: 1280px) and (max-width: 1537px) {
+        .media-wrapper .card-body {
+            height: 230px !important;
+        }
+    }
+
+    @media only screen and (min-width: 1536px) and (max-width: 1745px) {
+        .media-wrapper .card-body {
+            height: 270px !important;
+        }
+    }
+
+    @media only screen and (max-width: 1024px) and (min-width: 576px) {
+
+        .media-wrapper .card-header,
+        .media-wrapper .card-footer {
+            font-size: 14px;
+        }
+
+        .media-wrapper .card-header {
+            display: block;
+        }
+
+        .media-wrapper .card-header a {
+            font-size: 12px;
+        }
+    }
+
+    @media(min-width:768px) and (max-width:1200px) {
+        .customer-wrapper .card-body {
+            padding: 16px;
+        }
+
+        .customer-wrapper .card-body a p {
+            font-size: 14px;
+        }
+    }
+
+    @media only screen and (min-width:768px) and (max-width:800px) {
+        .notifier-alert {
+            top: 55px !important;
+        }
+
+    }
+
+    @media only screen and (min-width:801px) and (max-width:1024px) {
+        .notifier-alert {
+            top: 114px !important;
+        }
+
+    }
+
+    @media only screen and (min-width: 1025px) and (max-width: 1366px) {
+        .notifier-alert {
+            top: 95px !important;
+            z-index: 9;
+        }
+    }
+
+    @media only screen and (min-width:769px) and (max-width:1024px) {
+        .media-wrapper .card-body {
+            height: 180px !important;
+        }
+
+    }
+
+    @media (max-width: 768px) {
+
+        .media-wrapper .card {
+            margin-left: 0px !important;
+            margin-right: 0px !important;
+        }
+
+        .media-wrapper .card-body {
+            height: 270px !important;
+        }
+
+        .slider-wrapper .carousel-inner .carousel-item {
+            height: 270px;
+            background-position: right;
+        }
+    }
+
+    .media-wrapper .card-header {
+        background: var(--primary-color) !important;
+        color: #fff;
+    }
+
+    #socialMediaRow .card {
+        margin-bottom: 20px;
+    }
+  .section-title h1 {
+    font-size: var(--bold-fonts-size);
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+    #hero {
+  /*height: 670px;*/
+    height: calc(75vh - 0vh) !important;
+}
+  #hero .slider-wrapper .carousel-item {
+   /* background-size: cover !important;*/
+    height: calc(75vh - 0vh) !important;
+}
+     @media only screen and (min-width: 320px) and (max-width: 420px) {
+      #hero {
+        height: 670px;
+        height: auto !important;
+    }
+      #hero .slider-wrapper .carousel-item {
+        height: calc(100vh - 78vh) !important;
+    }
+  }
+   
+  @media only screen and (min-width: 768px) and (max-width: 999px) {
+      #hero, #hero .carousel-item {
+        height: 500px !important;
+    }
+  }
+  
+  @media only screen and (min-width: 601px) and (max-width: 800px) {
+      #hero .slider-wrapper .carousel-item {
+        height: calc(100vh - 65vh) !important;
+    }
+  #hero {
+        height: auto !important;
+    }
+  }
+    
+  @media only screen and (min-width: 801px) and (max-width: 1026px) {
+      #hero {
+        height: auto !important;
+    }
+      #hero .slider-wrapper .carousel-item {
+        height: calc(100vh - 70vh) !important;
+    }
+  }
+  .section-title h1 {
+    z-index: 0 !important;
+  }
